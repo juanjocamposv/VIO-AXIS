@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "156409532862",
+    "project_id": "pruebaapp-2026",
+    "storage_bucket": "pruebaapp-2026.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:156409532862:android:691d7144fd7ac38ed429ef",
+        "android_client_info": {
+          "package_name": "com.abr.prueba"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD9BSznTIwrCb_PrFpYLYQjPIf0SlPPiUg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
